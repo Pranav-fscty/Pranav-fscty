@@ -1,4 +1,3 @@
-I build ML systems, then test what they actually do.
 
 **Projects**
 
